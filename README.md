@@ -1,7 +1,3 @@
-# Clustering-dan-Klasifikasi-Transaksi-Pelanggan
-Machine Learning project for customer transaction segmentation using K-Means Clustering and classification using Decision Tree and Random Forest with hyperparameter tuning.
-
-
 # Customer Transaction Clustering and Classification
 
 Proyek Machine Learning untuk menganalisis pola transaksi pelanggan menggunakan metode K-Means Clustering dan klasifikasi dengan Decision Tree serta Random Forest. Proyek ini bertujuan mengelompokkan data transaksi berdasarkan karakteristiknya, kemudian membangun model untuk memprediksi hasil pengelompokan tersebut.
